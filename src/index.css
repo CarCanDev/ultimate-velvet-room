@@ -1,0 +1,12 @@
+body {
+  background-color: #0a192f;
+  /* Azul muy oscuro estilo Velvet Room */
+  color: #e6f1ff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
